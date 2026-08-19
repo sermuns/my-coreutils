@@ -1,6 +1,6 @@
 just quick rewrite in rust of GNU coreutils + some more stuff
 
-- [ ] ls
+- [x] ls
 - [ ] rm
 - [ ] mkdir
 - [ ] chmod/chown/chgrp
