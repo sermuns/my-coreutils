@@ -1,7 +1,7 @@
 just quick rewrite in rust of GNU coreutils + some more stuff
 
 - [x] ls
-- [ ] rm
+- [x] rm
 - [ ] mkdir
 - [ ] chmod/chown/chgrp
 - [ ] df
